@@ -124,7 +124,17 @@
     </div>
   </section>
 
-  <footer>Follow progress on <a href="https://github.com/openbar-menu">GitHub</a></footer>
+  <footer>
+    Get involved: <a href="#" id="contact">contact us</a>
+  </footer>
 </main>
+<script>
+  // Address is assembled only on click, so it never appears in the page source
+  document.getElementById('contact').addEventListener('click', function (e) {
+    e.preventDefault();
+    var parts = ['emily', 'hartop', 'ntnu', 'no'];
+    window.location.href = 'mailto:' + parts[0] + '.' + parts[1] + '@' + parts[2] + '.' + parts[3];
+  });
+</script>
 </body>
 </html>
